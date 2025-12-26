@@ -1,0 +1,27 @@
+.venv/
+.env
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+build/
+dist/
+.eggs/
+*.egg-info/
+*.egg
+.vscode/
+.idea/
+.DS_Store
+*.log
+.ipynb_checkpoints/
+coverage/
+.mypy_cache/
+.pytest_cache/
+
+# Mac
+*.DS_Store
+
+# Audio/temp
+jarvis-record-*.wav
